@@ -1,0 +1,23 @@
+# Configuración local y cachés del IDE
+local.properties
+.idea/
+*.iml
+.gradle/
+.kotlin/
+
+# Archivos generados
+build/
+.externalNativeBuild/
+.cxx/
+/captures/
+*.apk
+*.aab
+
+# Archivos de firma locales
+*.jks
+*.keystore
+keystore.properties
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

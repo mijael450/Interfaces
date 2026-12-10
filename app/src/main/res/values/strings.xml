@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Interfaces</string>
+    <string name="form_title">Iniciar sesión</string>
+    <string name="label_email">Correo electrónico</string>
+    <string name="label_phone">Teléfono</string>
+    <string name="label_password">Contraseña</string>
+    <string name="login">Ingresar</string>
+    <string name="form_actions">Opciones del formulario</string>
+    <string name="action_demo">Cargar datos de ejemplo</string>
+    <string name="action_clear">Limpiar formulario</string>
+    <string name="demo_email" translatable="false">ana@example.com</string>
+    <string name="demo_phone" translatable="false">0990000000</string>
+    <string name="contact_title">Ficha de contacto</string>
+    <string name="contact_hint">Mantén presionada la ficha para copiar sus datos.</string>
+    <string name="contact_actions">Acciones de la ficha</string>
+    <string name="action_copy_email">Copiar correo</string>
+    <string name="action_copy_phone">Copiar teléfono</string>
+    <string name="missing_value">Sin registrar</string>
+    <string name="copied">Copiado al portapapeles</string>
+    <string name="back_to_form">Volver al formulario</string>
+</resources>
